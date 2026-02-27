@@ -1,0 +1,1 @@
+# SistemaGestaoAcademica2026
